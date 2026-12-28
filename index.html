@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of SK Amanulla — B.Tech Computer Science and Engineering (AI & ML) student at Audisankara Deemed to be University. Aspiring Software Developer and AI/ML Engineer." />
+  <meta name="theme-color" content="#080810" />
+  <title>SK Amanulla | Aspiring Software Developer &amp; AI/ML Engineer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient Futuristic Background Layers -->
+  <div class="bg-layers" aria-hidden="true">
+    <canvas id="neuralCanvas"></canvas>
+    <div class="bg-grid"></div>
+    <div class="orb orb-purple"></div>
+    <div class="orb orb-blue"></div>
+    <div class="orb orb-cyan"></div>
+  </div>
+
+  <!-- Skip to Content -->
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="SK Amanulla Home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L20.66 7V17L12 22L3.34 17V7L12 2Z" stroke="url(#logoGrad)" stroke-width="1.8" />
+            <path d="M8.5 15.5L12 8L15.5 15.5" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M9.8 13H14.2" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round" />
+            <defs>
+              <linearGradient id="logoGrad" x1="3" y1="2" x2="21" y2="22" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#a855f7" />
+                <stop offset="0.5" stop-color="#3b82f6" />
+                <stop offset="1" stop-color="#22d3ee" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">SK <span class="gradient-text">AMANULLA</span></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#education" class="nav-link" data-section="education">Education</a>
+        <a href="#contact" class="nav-link nav-cta" data-section="contact">Contact</a>
+      </nav>
+
+      <button
+        class="hamburger"
+        id="hamburger"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO SECTION ===================== -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>B.Tech CSE (AI &amp; ML) &bull; Semester 3 Completed</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="gradient-text">SK Amanulla</span>
+          </h1>
+
+          <h2 class="hero-subtitle">
+            I&rsquo;m an <span class="highlight-soft">Aspiring Software Developer</span>
+          </h2>
+
+          <div class="typing-line" aria-live="polite">
+            <span class="prompt-symbol" aria-hidden="true">&gt;_</span>
+            <span class="typed-text" id="typedText"></span>
+            <span class="cursor" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-description">
+            Passionate about programming, technology and building innovative solutions. Currently exploring the world of Computer Science, Artificial Intelligence and Machine Learning.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-glass">
+              <span>Contact Me</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-label">University</span>
+              <span class="meta-value">Audisankara Deemed to be University</span>
+            </div>
+            <div class="meta-divider" aria-hidden="true"></div>
+            <div class="meta-item">
+              <span class="meta-label">Core Stack</span>
+              <span class="meta-value">Python &bull; C Programming</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated 3D-Style Developer / AI Visual -->
+        <div class="hero-visual reveal reveal-delay-2" aria-hidden="true">
+          <div class="scene-3d" id="scene3d">
+            <div class="core-glow"></div>
+
+            <!-- Rotating 3D Orbital Rings -->
+            <div class="orbit-system">
+              <div class="orbit orbit-1"><span class="orbit-node node-purple"></span></div>
+              <div class="orbit orbit-2"><span class="orbit-node node-cyan"></span></div>
+              <div class="orbit orbit-3"><span class="orbit-node node-blue"></span></div>
+
+              <!-- Central Wireframe Geometric AI Core -->
+              <div class="ai-core">
+                <svg class="core-svg" viewBox="0 0 220 220" fill="none">
+                  <defs>
+                    <linearGradient id="coreLine1" x1="0" y1="0" x2="220" y2="220" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#a855f7" />
+                      <stop offset="0.5" stop-color="#3b82f6" />
+                      <stop offset="1" stop-color="#22d3ee" />
+                    </linearGradient>
+                    <radialGradient id="coreCenter" cx="50%" cy="50%" r="50%">
+                      <stop stop-color="#a855f7" stop-opacity="0.7" />
+                      <stop offset="0.5" stop-color="#3b82f6" stop-opacity="0.3" />
+                      <stop offset="1" stop-color="#080810" stop-opacity="0" />
+                    </radialGradient>
+                  </defs>
+                  <circle cx="110" cy="110" r="88" fill="url(#coreCenter)" />
+                  <polygon points="110,28 182,70 182,150 110,192 38,150 38,70" stroke="url(#coreLine1)" stroke-width="1.2" opacity="0.65" />
+                  <polygon points="110,48 164,80 164,140 110,172 56,140 56,80" stroke="#22d3ee" stroke-width="1" opacity="0.5" stroke-dasharray="4 4" />
+                  <line x1="110" y1="28" x2="110" y2="192" stroke="url(#coreLine1)" stroke-width="0.9" opacity="0.45" />
+                  <line x1="38" y1="70" x2="182" y2="150" stroke="url(#coreLine1)" stroke-width="0.9" opacity="0.45" />
+                  <line x1="182" y1="70" x2="38" y2="150" stroke="url(#coreLine1)" stroke-width="0.9" opacity="0.45" />
+                  <circle cx="110" cy="110" r="24" stroke="#22d3ee" stroke-width="1.6" fill="rgba(139, 92, 246, 0.14)" />
+                  <circle cx="110" cy="110" r="10" fill="#22d3ee" opacity="0.9" />
+                  <circle cx="110" cy="28" r="4" fill="#a855f7" />
+                  <circle cx="182" cy="70" r="4" fill="#3b82f6" />
+                  <circle cx="182" cy="150" r="4" fill="#22d3ee" />
+                  <circle cx="110" cy="192" r="4" fill="#a855f7" />
+                  <circle cx="38" cy="150" r="4" fill="#3b82f6" />
+                  <circle cx="38" cy="70" r="4" fill="#22d3ee" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Floating Glass Code Window -->
+            <div class="code-card glass-panel">
+              <div class="code-header">
+                <div class="window-dots">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <span class="code-filename">amanulla.py</span>
+                <span class="code-lang">PY</span>
+              </div>
+              <pre class="code-body"><code><span class="c-kw">class</span> <span class="c-cls">Developer</span>:
+  <span class="c-fn">def</span> <span class="c-attr">__init__</span>(<span class="c-self">self</span>):
+    <span class="c-self">self</span>.name = <span class="c-str">"SK Amanulla"</span>
+    <span class="c-self">self</span>.degree = <span class="c-str">"B.Tech AI &amp; ML"</span>
+    <span class="c-self">self</span>.semester = <span class="c-num">3</span>
+    <span class="c-self">self</span>.skills = [<span class="c-str">"Python"</span>, <span class="c-str">"C"</span>]
+    <span class="c-self">self</span>.goal = <span class="c-str">"AI/ML Engineer"</span>
+
+  <span class="c-fn">def</span> <span class="c-attr">status</span>(<span class="c-self">self</span>):
+    <span class="c-kw">return</span> <span class="c-str">"Learning &amp; Building..."</span></code></pre>
+            </div>
+
+            <!-- Floating Satellite Badges -->
+            <div class="float-badge badge-python glass-panel">
+              <span class="badge-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 2C9 2 8 3.2 8 5.2V8h5v1H6.5C4.6 9 3 10.6 3 13s1.6 4 3.5 4H8v-2.2c0-1.9 1.6-3.5 3.5-3.5H16c1.1 0 2-.9 2-2V5.2C18 3.2 15.5 2 12 2z" fill="#3b82f6"/>
+                  <path d="M12 22c3 0 4-1.2 4-3.2V16h-5v-1h6.5c1.9 0 3.5-1.6 3.5-4s-1.6-4-3.5-4H16v2.2c0 1.9-1.6 3.5-3.5 3.5H8c-1.1 0-2 .9-2 2v4.1C6 20.8 8.5 22 12 22z" fill="#22d3ee"/>
+                </svg>
+              </span>
+              <span>Python</span>
+            </div>
+
+            <div class="float-badge badge-c glass-panel">
+              <span class="badge-mono">C</span>
+              <span>C Language</span>
+            </div>
+
+            <div class="float-badge badge-ai glass-panel">
+              <span class="badge-dot"></span>
+              <span>AI &amp; ML</span>
+            </div>
+
+            <div class="float-badge badge-sem glass-panel">
+              <span class="badge-sem-label">SEM</span>
+              <span class="badge-sem-num">03</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Scroll Indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="mouse"><span class="wheel"></span></span>
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 // Introduction</span>
+          <h2 class="section-title">A Little <span class="gradient-text">About Me</span></h2>
+          <p class="section-subtitle">Dedicated to building strong fundamentals in Computer Science and growing into a capable AI/ML engineer.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-main glass-panel spotlight-card reveal">
+            <div class="about-badge-row">
+              <span class="chip chip-purple">Undergraduate</span>
+              <span class="chip chip-cyan">AI &amp; ML Track</span>
+            </div>
+            <p class="about-text">
+              I&rsquo;m SK Amanulla, a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at Audisankara Deemed to be University. I have completed my third semester and am continuously improving my programming and problem-solving skills. I enjoy exploring new technologies, learning programming concepts and developing creative solutions.
+            </p>
+
+            <div class="about-pillars">
+              <div class="pillar-item">
+                <div class="pillar-icon icon-purple">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Core Programming</h3>
+                  <p>Strengthening logic, syntax, and problem-solving with Python and C.</p>
+                </div>
+              </div>
+
+              <div class="pillar-item">
+                <div class="pillar-icon icon-blue">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="3"></circle>
+                    <path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3>AI &amp; ML Focus</h3>
+                  <p>Building the mathematical and algorithmic base for intelligent systems.</p>
+                </div>
+              </div>
+
+              <div class="pillar-item">
+                <div class="pillar-icon icon-cyan">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Continuous Growth</h3>
+                  <p>Consistently exploring new tech stacks and turning concepts into projects.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="about-profile glass-panel spotlight-card reveal reveal-delay-2">
+            <div class="profile-avatar-wrap">
+              <div class="profile-avatar">
+                <span>SA</span>
+              </div>
+              <div class="profile-id">
+                <h3>SK Amanulla</h3>
+                <p>Aspiring Software Developer &amp; AI/ML Engineer</p>
+              </div>
+            </div>
+
+            <ul class="profile-specs">
+              <li>
+                <span class="spec-key">Degree</span>
+                <span class="spec-val">B.Tech &ndash; CSE (AI &amp; ML)</span>
+              </li>
+              <li>
+                <span class="spec-key">College</span>
+                <span class="spec-val">Audisankara Deemed to be University</span>
+              </li>
+              <li>
+                <span class="spec-key">Status</span>
+                <span class="spec-val status-inline"><span class="dot-sm"></span>3rd Semester Completed</span>
+              </li>
+              <li>
+                <span class="spec-key">Languages</span>
+                <span class="spec-val">Python, C</span>
+              </li>
+              <li>
+                <span class="spec-key">Career Goal</span>
+                <span class="spec-val">Software Developer &amp; AI/ML Engineer</span>
+              </li>
+            </ul>
+
+            <a href="#education" class="profile-link">
+              <span>View Academic Journey</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </aside>
+        </div>
+
+        <!-- Animated Statistics -->
+        <div class="stats-grid reveal">
+          <div class="stat-card glass-panel spotlight-card">
+            <div class="stat-icon icon-purple">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <div class="stat-info">
+              <div class="stat-value gradient-text">B.Tech</div>
+              <div class="stat-label">CSE (AI &amp; ML)</div>
+              <p class="stat-note">Audisankara Deemed to be University</p>
+            </div>
+          </div>
+
+          <div class="stat-card glass-panel spotlight-card">
+            <div class="stat-ring-wrap">
+              <svg class="stat-ring" viewBox="0 0 64 64" aria-hidden="true">
+                <circle class="ring-track" cx="32" cy="32" r="27" />
+                <circle class="ring-fill ring-blue" cx="32" cy="32" r="27" data-progress="37.5" />
+              </svg>
+              <span class="ring-center-text"><span class="counter" data-target="3">0</span><small>rd</small></span>
+            </div>
+            <div class="stat-info">
+              <div class="stat-value"><span class="counter" data-target="3">0</span>rd Semester</div>
+              <div class="stat-label">Completed</div>
+              <p class="stat-note">3 of 8 semesters achieved</p>
+            </div>
+          </div>
+
+          <div class="stat-card glass-panel spotlight-card">
+            <div class="stat-ring-wrap">
+              <svg class="stat-ring" viewBox="0 0 64 64" aria-hidden="true">
+                <circle class="ring-track" cx="32" cy="32" r="27" />
+                <circle class="ring-fill ring-cyan" cx="32" cy="32" r="27" data-progress="75" />
+              </svg>
+              <span class="ring-center-text"><span class="counter" data-target="2">0</span></span>
+            </div>
+            <div class="stat-info">
+              <div class="stat-value"><span class="counter" data-target="2">0</span> Languages</div>
+              <div class="stat-label">Programming Languages</div>
+              <p class="stat-note">Python &amp; C Programming</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS SECTION ===================== -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 // Capabilities &amp; Roadmap</span>
+          <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+          <p class="section-subtitle">Strong foundations in programming, with an honest roadmap of AI, ML, and web technologies I am currently exploring.</p>
+        </div>
+
+        <!-- Skill Category Filter Tabs -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category">
+          <button class="filter-btn active" type="button" data-skill-filter="all" role="tab" aria-selected="true">All Categories</button>
+          <button class="filter-btn" type="button" data-skill-filter="programming" role="tab" aria-selected="false">Programming</button>
+          <button class="filter-btn" type="button" data-skill-filter="ai" role="tab" aria-selected="false">Artificial Intelligence</button>
+          <button class="filter-btn" type="button" data-skill-filter="ml" role="tab" aria-selected="false">Machine Learning</button>
+          <button class="filter-btn" type="button" data-skill-filter="web" role="tab" aria-selected="false">Web Development</button>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <!-- Programming: Python -->
+          <article class="skill-card glass-panel spotlight-card reveal" data-skill-category="programming">
+            <div class="skill-top">
+              <div class="skill-icon icon-blue">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12 2.5c-2.9 0-3.8 1.2-3.8 3.1v2.6h4.8v1H6.6C4.7 9.2 3.2 10.7 3.2 13s1.5 3.8 3.4 3.8h1.6v-2.1c0-1.9 1.5-3.4 3.4-3.4h4.3c1 0 1.9-.8 1.9-1.9V5.6c0-1.9-2.4-3.1-5.8-3.1z" fill="#60a5fa"/>
+                  <path d="M12 21.5c2.9 0 3.8-1.2 3.8-3.1v-2.6h-4.8v-1h6.4c1.9 0 3.4-1.5 3.4-3.8s-1.5-3.8-3.4-3.8h-1.6v2.1c0 1.9-1.5 3.4-3.4 3.4H8.1c-1 0-1.9.8-1.9 1.9v3.8c0 1.9 2.4 3.1 5.8 3.1z" fill="#22d3ee"/>
+                </svg>
+              </div>
+              <span class="skill-status status-active">Core Skill</span>
+            </div>
+            <h3 class="skill-name">Python</h3>
+            <span class="skill-cat">Programming</span>
+            <p class="skill-desc">Clean syntax, control flow, functions, modular scripting, and building problem-solving habits for future AI/ML work.</p>
+            <div class="skill-meter">
+              <div class="meter-labels">
+                <span>Foundation</span>
+                <span>Building Daily</span>
+              </div>
+              <div class="meter-track">
+                <div class="meter-bar bar-gradient-blue" data-level="72"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Programming: C -->
+          <article class="skill-card glass-panel spotlight-card reveal reveal-delay-1" data-skill-category="programming">
+            <div class="skill-top">
+              <div class="skill-icon icon-purple">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12 2.5 20.2 7.25v9.5L12 21.5l-8.2-4.75v-9.5L12 2.5z" stroke="#a855f7" stroke-width="1.6" fill="rgba(168,85,247,0.12)"/>
+                  <path d="M15.1 9.5A3.9 3.9 0 1 0 15.1 14.5" stroke="#e9d5ff" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <span class="skill-status status-active">Core Skill</span>
+            </div>
+            <h3 class="skill-name">C Programming</h3>
+            <span class="skill-cat">Programming</span>
+            <p class="skill-desc">Structured programming fundamentals including loops, arrays, functions, strings, and core algorithmic thinking.</p>
+            <div class="skill-meter">
+              <div class="meter-labels">
+                <span>Foundation</span>
+                <span>Building Daily</span>
+              </div>
+              <div class="meter-track">
+                <div class="meter-bar bar-gradient-purple" data-level="70"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Artificial Intelligence -->
+          <article class="skill-card glass-panel spotlight-card reveal reveal-delay-2" data-skill-category="ai">
+            <div class="skill-top">
+              <div class="skill-icon icon-cyan">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 4.5a2.5 2.5 0 0 0-4.96-.46 2.5 2.5 0 0 0-1.98 3 2.5 2.5 0 0 0-1.32 4.24 3 3 0 0 0 .34 5.58 2.5 2.5 0 0 0 2.96 3.08A2.5 2.5 0 0 0 12 19.5"></path>
+                  <path d="M12 4.5a2.5 2.5 0 0 1 4.96-.46 2.5 2.5 0 0 1 1.98 3 2.5 2.5 0 0 1 1.32 4.24 3 3 0 0 1-.34 5.58 2.5 2.5 0 0 1-2.96 3.08A2.5 2.5 0 0 1 12 19.5"></path>
+                  <path d="M12 4.5v15"></path>
+                </svg>
+              </div>
+              <span class="skill-status status-exploring"><span class="explore-dot"></span>Currently Exploring</span>
+            </div>
+            <h3 class="skill-name">AI Fundamentals</h3>
+            <span class="skill-cat">Artificial Intelligence</span>
+            <p class="skill-desc">Discovering core concepts of intelligent agents, search algorithms, logical reasoning, and real-world AI applications.</p>
+            <div class="skill-tags">
+              <span>Search &amp; Logic</span>
+              <span>Intelligent Systems</span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-panel spotlight-card reveal" data-skill-category="ai">
+            <div class="skill-top">
+              <div class="skill-icon icon-purple">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
+                </svg>
+              </div>
+              <span class="skill-status status-exploring"><span class="explore-dot"></span>Currently Exploring</span>
+            </div>
+            <h3 class="skill-name">Generative &amp; Applied AI</h3>
+            <span class="skill-cat">Artificial Intelligence</span>
+            <p class="skill-desc">Learning how modern LLMs, prompt engineering, and AI developer workflows accelerate software innovation.</p>
+            <div class="skill-tags">
+              <span>NLP Basics</span>
+              <span>LLM Concepts</span>
+            </div>
+          </article>
+
+          <!-- Machine Learning -->
+          <article class="skill-card glass-panel spotlight-card reveal reveal-delay-1" data-skill-category="ml">
+            <div class="skill-top">
+              <div class="skill-icon icon-blue">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 3v18h18"></path>
+                  <path d="m7 14 4-4 4 4 5-5"></path>
+                  <circle cx="7" cy="14" r="1.2"></circle>
+                  <circle cx="11" cy="10" r="1.2"></circle>
+                  <circle cx="15" cy="14" r="1.2"></circle>
+                  <circle cx="20" cy="9" r="1.2"></circle>
+                </svg>
+              </div>
+              <span class="skill-status status-exploring"><span class="explore-dot"></span>Currently Exploring</span>
+            </div>
+            <h3 class="skill-name">Data &amp; ML Foundations</h3>
+            <span class="skill-cat">Machine Learning</span>
+            <p class="skill-desc">Preparing to work with supervised learning, regression, classification, and Python data libraries like NumPy and Pandas.</p>
+            <div class="skill-tags">
+              <span>NumPy &amp; Pandas</span>
+              <span>Statistics</span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-panel spotlight-card reveal reveal-delay-2" data-skill-category="ml">
+            <div class="skill-top">
+              <div class="skill-icon icon-cyan">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="5" cy="6" r="2.2"></circle>
+                  <circle cx="5" cy="18" r="2.2"></circle>
+                  <circle cx="12" cy="12" r="2.2"></circle>
+                  <circle cx="19" cy="6" r="2.2"></circle>
+                  <circle cx="19" cy="18" r="2.2"></circle>
+                  <path d="m7 7.2 3 3.2m-3 6.4 3-3.2m4-3.2 3-3.2m-3 6.4 3 3.2"></path>
+                </svg>
+              </div>
+              <span class="skill-status status-exploring"><span class="explore-dot"></span>Currently Exploring</span>
+            </div>
+            <h3 class="skill-name">Neural Networks</h3>
+            <span class="skill-cat">Machine Learning</span>
+            <p class="skill-desc">Curious about perceptrons, deep learning architectures, model training cycles, and evaluation metrics.</p>
+            <div class="skill-tags">
+              <span>Scikit-learn</span>
+              <span>Deep Learning</span>
+            </div>
+          </article>
+
+          <!-- Web Development -->
+          <article class="skill-card glass-panel spotlight-card reveal" data-skill-category="web">
+            <div class="skill-top">
+              <div class="skill-icon icon-purple">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="14" x="2" y="3" rx="2"></rect>
+                  <line x1="8" x2="16" y1="21" y2="21"></line>
+                  <line x1="12" x2="12" y1="17" y2="21"></line>
+                </svg>
+              </div>
+              <span class="skill-status status-exploring"><span class="explore-dot"></span>Currently Exploring</span>
+            </div>
+            <h3 class="skill-name">HTML5, CSS3 &amp; Layouts</h3>
+            <span class="skill-cat">Web Development</span>
+            <p class="skill-desc">Exploring semantic structure, responsive CSS grids, modern glassmorphism UI, and clean accessibility practices.</p>
+            <div class="skill-tags">
+              <span>Responsive UI</span>
+              <span>Flex &amp; Grid</span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-panel spotlight-card reveal reveal-delay-1" data-skill-category="web">
+            <div class="skill-top">
+              <div class="skill-icon icon-blue">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"></path>
+                </svg>
+              </div>
+              <span class="skill-status status-exploring"><span class="explore-dot"></span>Currently Exploring</span>
+            </div>
+            <h3 class="skill-name">JavaScript (ES6+)</h3>
+            <span class="skill-cat">Web Development</span>
+            <p class="skill-desc">Getting familiar with DOM manipulation, interactive animations, event handling, and building dynamic frontends.</p>
+            <div class="skill-tags">
+              <span>DOM &amp; Events</span>
+              <span>Interactive UI</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS SECTION ===================== -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 // Selected &amp; Upcoming Work</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">A curated showcase of placeholder projects across Python, C Programming, and AI &amp; ML as I build out my engineering portfolio.</p>
+        </div>
+
+        <!-- Project Filters -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by track">
+          <button class="filter-btn active" type="button" data-project-filter="all" role="tab" aria-selected="true">All Projects</button>
+          <button class="filter-btn" type="button" data-project-filter="python" role="tab" aria-selected="false">Python Projects</button>
+          <button class="filter-btn" type="button" data-project-filter="c" role="tab" aria-selected="false">C Programming</button>
+          <button class="filter-btn" type="button" data-project-filter="aiml" role="tab" aria-selected="false">AI &amp; ML Projects</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Python Project 1 -->
+          <article class="project-card glass-panel spotlight-card reveal" data-project-category="python">
+            <div class="project-preview preview-python">
+              <div class="preview-pattern" aria-hidden="true"></div>
+              <div class="preview-code-chip">
+                <span>$ python tracker.py</span>
+                <span class="preview-blink">_</span>
+              </div>
+              <div class="preview-glyph" aria-hidden="true">01</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="chip chip-blue">Python Project</span>
+                <span class="project-status">In Development</span>
+              </div>
+              <h3 class="project-title">Smart Study &amp; Task Tracker</h3>
+              <p class="project-desc">A clean command-line Python utility designed to organize semester subjects, track daily coding streaks, and manage assignment deadlines.</p>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>CLI</span>
+                <span>File I/O</span>
+              </div>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn-card-primary"
+                  data-modal-open
+                  data-title="Smart Study &amp; Task Tracker"
+                  data-category="Python Project"
+                  data-status="In Development (Placeholder)"
+                  data-desc="A modular Python CLI application created to practice structured programming, loops, dictionaries, and persistent storage while staying organized during B.Tech semesters."
+                  data-tech="Python,CLI Design,JSON / File I/O,Problem Solving"
+                  data-features="Add, update, and complete semester tasks with priority flags|Track daily coding and revision streaks automatically|Filter upcoming deadlines by subject or urgency|Save data cleanly between sessions using local files"
+                >
+                  View Details
+                </button>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn-card-icon" aria-label="View placeholder repository on GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.26 5.67.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Python Project 2 -->
+          <article class="project-card glass-panel spotlight-card reveal reveal-delay-1" data-project-category="python">
+            <div class="project-preview preview-python-alt">
+              <div class="preview-pattern" aria-hidden="true"></div>
+              <div class="preview-code-chip">
+                <span>def solve_quiz(score):</span>
+                <span class="preview-blink">_</span>
+              </div>
+              <div class="preview-glyph" aria-hidden="true">02</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="chip chip-blue">Python Project</span>
+                <span class="project-status">Planned</span>
+              </div>
+              <h3 class="project-title">Logic &amp; Coding Quiz Engine</h3>
+              <p class="project-desc">An interactive Python quiz application focused on practicing foundational algorithms, loops, conditionals, and technical MCQs.</p>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>Functions</span>
+                <span>Algorithms</span>
+              </div>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn-card-primary"
+                  data-modal-open
+                  data-title="Logic &amp; Coding Quiz Engine"
+                  data-category="Python Project"
+                  data-status="Planned (Placeholder)"
+                  data-desc="An educational Python project built to sharpen problem-solving skills through randomized quizzes covering C, Python syntax, and core CS concepts."
+                  data-tech="Python,Functions,Random Module,Data Structures"
+                  data-features="Randomized question bank sorted by difficulty level|Instant explanations after each submitted answer|Score summary and weak-topic performance report|Easy JSON import for adding custom subject packs"
+                >
+                  View Details
+                </button>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn-card-icon" aria-label="View placeholder repository on GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.26 5.67.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- C Programming Project 1 -->
+          <article class="project-card glass-panel spotlight-card reveal reveal-delay-2" data-project-category="c">
+            <div class="project-preview preview-c">
+              <div class="preview-pattern" aria-hidden="true"></div>
+              <div class="preview-code-chip">
+                <span>struct Student { int id; };</span>
+              </div>
+              <div class="preview-glyph" aria-hidden="true">03</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="chip chip-purple">C Programming</span>
+                <span class="project-status">In Development</span>
+              </div>
+              <h3 class="project-title">Student Record System</h3>
+              <p class="project-desc">A menu-driven C console application leveraging structures, arrays, and modular functions to manage student profiles and marks.</p>
+              <div class="project-tech">
+                <span>C Language</span>
+                <span>Structs</span>
+                <span>Arrays</span>
+              </div>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn-card-primary"
+                  data-modal-open
+                  data-title="Student Record System"
+                  data-category="C Programming Project"
+                  data-status="In Development (Placeholder)"
+                  data-desc="A classic systems-thinking C project focused on memory-conscious record storage, clean menu UX, input validation, and structured file handling concepts."
+                  data-tech="C,Structures,Arrays,File Handling"
+                  data-features="Create, search, modify, and remove student entries|Automatic GPA and percentage computation|Formatted tabular console output|Input validation to guard against invalid entries"
+                >
+                  View Details
+                </button>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn-card-icon" aria-label="View placeholder repository on GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.26 5.67.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- C Programming Project 2 -->
+          <article class="project-card glass-panel spotlight-card reveal" data-project-category="c">
+            <div class="project-preview preview-c-alt">
+              <div class="preview-pattern" aria-hidden="true"></div>
+              <div class="preview-code-chip">
+                <span>gcc ledger.c -o ledger</span>
+              </div>
+              <div class="preview-glyph" aria-hidden="true">04</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="chip chip-purple">C Programming</span>
+                <span class="project-status">Planned</span>
+              </div>
+              <h3 class="project-title">Console Banking Simulator</h3>
+              <p class="project-desc">A structured C simulation demonstrating account creation, balance tracking, transaction validation, and clean control flow.</p>
+              <div class="project-tech">
+                <span>C Language</span>
+                <span>Functions</span>
+                <span>Control Flow</span>
+              </div>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn-card-primary"
+                  data-modal-open
+                  data-title="Console Banking Simulator"
+                  data-category="C Programming Project"
+                  data-status="Planned (Placeholder)"
+                  data-desc="A practice project implementing modular C architecture to simulate essential banking operations cleanly with robust error checks and readable prompts."
+                  data-tech="C,Modular Functions,Switch Menus,Input Validation"
+                  data-features="Create simulated accounts with unique account numbers|Support deposit, withdrawal, and balance inquiries|Maintain a concise session transaction history|Safe handling for overdrafts and invalid menu inputs"
+                >
+                  View Details
+                </button>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn-card-icon" aria-label="View placeholder repository on GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.26 5.67.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- AI & ML Project 1 -->
+          <article class="project-card glass-panel spotlight-card reveal reveal-delay-1" data-project-category="aiml">
+            <div class="project-preview preview-ai">
+              <div class="preview-pattern" aria-hidden="true"></div>
+              <div class="preview-code-chip">
+                <span>model.fit(X_train, y_train)</span>
+              </div>
+              <div class="preview-glyph" aria-hidden="true">05</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="chip chip-cyan">AI &amp; ML Project</span>
+                <span class="project-status status-upcoming">Upcoming</span>
+              </div>
+              <h3 class="project-title">Student Performance Predictor</h3>
+              <p class="project-desc">An upcoming Machine Learning exploration analyzing study hours and attendance patterns to forecast academic performance trends.</p>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>ML Concepts</span>
+                <span>Data Analysis</span>
+              </div>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn-card-primary"
+                  data-modal-open
+                  data-title="Student Performance Predictor"
+                  data-category="AI &amp; ML Project"
+                  data-status="Upcoming Exploration (Placeholder)"
+                  data-desc="A planned beginner-friendly Machine Learning project designed to connect Python fundamentals with data preprocessing, exploratory charts, and regression models."
+                  data-tech="Python,Data Analysis,NumPy/Pandas (Exploring),Regression (Exploring)"
+                  data-features="Clean and inspect synthetic student performance datasets|Visualize correlations between study habits and scores|Train and compare baseline predictive models|Document findings and accuracy metrics clearly"
+                >
+                  View Details
+                </button>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn-card-icon" aria-label="View placeholder repository on GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.26 5.67.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- AI & ML Project 2 -->
+          <article class="project-card glass-panel spotlight-card reveal reveal-delay-2" data-project-category="aiml">
+            <div class="project-preview preview-ai-alt">
+              <div class="preview-pattern" aria-hidden="true"></div>
+              <div class="preview-code-chip">
+                <span>agent.ask("Explain recursion")</span>
+              </div>
+              <div class="preview-glyph" aria-hidden="true">06</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="chip chip-cyan">AI &amp; ML Project</span>
+                <span class="project-status status-upcoming">Upcoming</span>
+              </div>
+              <h3 class="project-title">Intelligent Study Assistant</h3>
+              <p class="project-desc">A future AI concept project focused on organizing lecture notes, answering FAQs, and summarizing key CS topics.</p>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>AI Concepts</span>
+                <span>NLP Basics</span>
+              </div>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn-card-primary"
+                  data-modal-open
+                  data-title="Intelligent Study Assistant"
+                  data-category="AI &amp; ML Project"
+                  data-status="Upcoming Exploration (Placeholder)"
+                  data-desc="An ambitious future project exploring how natural language processing and modern AI concepts can help students revise core engineering subjects faster."
+                  data-tech="Python,AI Fundamentals,NLP Concepts (Exploring),Search Logic"
+                  data-features="Keyword and semantic-style note lookup prototype|Quick topic summary generator for exam revision|Guided flashcard prompts from course notes|Clean extensible design for future LLM integration"
+                >
+                  View Details
+                </button>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn-card-icon" aria-label="View placeholder repository on GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.26 5.67.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="projects-note reveal">
+          <span class="note-dot" aria-hidden="true"></span>
+          These showcase cards are structured placeholders representing my active and planned builds across Python, C, and AI/ML. Live repositories will be linked as each milestone ships.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION SECTION ===================== -->
+    <section id="education" class="education section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 // Academic Journey</span>
+          <h2 class="section-title">Education &amp; <span class="gradient-text">Milestones</span></h2>
+          <p class="section-subtitle">Laying a rigorous engineering foundation in Computer Science, Artificial Intelligence, and Machine Learning.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-line" aria-hidden="true"></div>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker marker-active" aria-hidden="true">
+              <span></span>
+            </div>
+            <div class="timeline-card glass-panel spotlight-card">
+              <div class="timeline-top">
+                <span class="chip chip-purple">Current Degree</span>
+                <span class="timeline-period">3rd Semester Completed</span>
+              </div>
+              <h3 class="timeline-title">B.Tech &ndash; Computer Science and Engineering (AI &amp; ML)</h3>
+              <p class="timeline-org">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+                Audisankara Deemed to be University
+              </p>
+              <p class="timeline-desc">
+                Pursuing undergraduate specialization in Artificial Intelligence and Machine Learning. Actively strengthening programming logic in Python and C while preparing for deeper coursework in algorithms, data science, and intelligent systems.
+              </p>
+
+              <!-- Visual Semester Progress Tracker -->
+              <div class="sem-tracker" aria-label="Degree progress: 3 of 8 semesters completed">
+                <div class="sem-header">
+                  <span>Degree Progress</span>
+                  <span class="sem-percent">3 / 8 Semesters</span>
+                </div>
+                <div class="sem-blocks">
+                  <span class="sem-block done" title="Semester 1 Completed">S1</span>
+                  <span class="sem-block done" title="Semester 2 Completed">S2</span>
+                  <span class="sem-block done" title="Semester 3 Completed">S3</span>
+                  <span class="sem-block current" title="Semester 4 Next">S4</span>
+                  <span class="sem-block" title="Semester 5 Upcoming">S5</span>
+                  <span class="sem-block" title="Semester 6 Upcoming">S6</span>
+                  <span class="sem-block" title="Semester 7 Upcoming">S7</span>
+                  <span class="sem-block" title="Semester 8 Upcoming">S8</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal reveal-delay-1">
+            <div class="timeline-marker marker-cyan" aria-hidden="true">
+              <span></span>
+            </div>
+            <div class="timeline-card glass-panel spotlight-card">
+              <div class="timeline-top">
+                <span class="chip chip-cyan">Skill Milestone</span>
+                <span class="timeline-period">Ongoing</span>
+              </div>
+              <h3 class="timeline-title">Programming Foundations &amp; Problem Solving</h3>
+              <p class="timeline-org">Self-Driven Practice &amp; Academic Labs</p>
+              <p class="timeline-desc">
+                Building fluency in C Programming and Python through structured lab exercises, coding practice, and small console-based projects designed to master core logic.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal reveal-delay-2">
+            <div class="timeline-marker marker-blue" aria-hidden="true">
+              <span></span>
+            </div>
+            <div class="timeline-card glass-panel spotlight-card">
+              <div class="timeline-top">
+                <span class="chip chip-blue">Next Horizon</span>
+                <span class="timeline-period">Upcoming Semesters</span>
+              </div>
+              <h3 class="timeline-title">AI / ML Specialization &amp; Software Engineering</h3>
+              <p class="timeline-org">Career Goal Roadmap</p>
+              <p class="timeline-desc">
+                Transitioning into data structures, machine learning pipelines, web fundamentals, and end-to-end projects toward becoming a skilled Software Developer and AI/ML Engineer.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT SECTION ===================== -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">05 // Get In Touch</span>
+          <h2 class="section-title">Let&rsquo;s <span class="gradient-text">Connect</span></h2>
+          <p class="section-subtitle">Always excited to connect with fellow students, developers, mentors, and anyone passionate about technology and AI.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info glass-panel spotlight-card reveal">
+            <h3 class="contact-heading">Start a Conversation</h3>
+            <p class="contact-copy">
+              Whether you&rsquo;d like to discuss programming, collaborate on beginner-friendly AI/ML projects, or share learning resources, feel free to reach out.
+            </p>
+
+            <div class="contact-cards">
+              <div class="info-tile">
+                <div class="info-icon icon-purple">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </div>
+                <div class="info-text">
+                  <span class="info-label">Email (Placeholder)</span>
+                  <span class="info-value" id="emailAddress">sk.amanulla@example.com</span>
+                </div>
+                <button type="button" class="copy-btn" id="copyEmailBtn" aria-label="Copy email address">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                  </svg>
+                  <span id="copyEmailLabel">Copy</span>
+                </button>
+              </div>
+
+              <div class="info-tile">
+                <div class="info-icon icon-cyan">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div class="info-text">
+                  <span class="info-label">Campus</span>
+                  <span class="info-value">Audisankara Deemed to be University</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-block">
+              <span class="social-label">Find Me Online</span>
+              <div class="social-links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub profile placeholder">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.26 5.67.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn profile placeholder">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.05c.53-.98 1.83-2.02 3.77-2.02C21.6 8.68 22 11.3 22 14.7V21h-4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21h-4V9z"/>
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+                <a href="mailto:sk.amanulla@example.com" class="social-btn" aria-label="Email SK Amanulla">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                  <span>Email</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form glass-panel spotlight-card reveal reveal-delay-2" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nameInput">Your Name</label>
+                <input type="text" id="nameInput" name="name" placeholder="Enter your name" required autocomplete="name" />
+                <span class="field-error" id="nameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="emailInput">Email Address</label>
+                <input type="email" id="emailInput" name="email" placeholder="you@example.com" required autocomplete="email" />
+                <span class="field-error" id="emailError"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subjectInput">Subject</label>
+              <input type="text" id="subjectInput" name="subject" placeholder="Collaboration, mentorship, or hello" required />
+              <span class="field-error" id="subjectError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="messageInput">Message</label>
+              <textarea id="messageInput" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+              <span class="field-error" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span class="btn-label">Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" x2="11" y1="2" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-text">SK <span class="gradient-text">AMANULLA</span></span>
+        </a>
+        <p>Aspiring Software Developer &amp; AI/ML Engineer &bull; Audisankara Deemed to be University</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#home" class="back-to-top" aria-label="Back to top">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6"></path>
+        </svg>
+      </a>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear">2026</span> SK Amanulla. Crafted with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- ===================== PROJECT DETAILS MODAL ===================== -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel glass-panel">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" x2="6" y1="6" y2="18"></line>
+          <line x1="6" x2="18" y1="6" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-meta">
+        <span class="chip chip-cyan" id="modalCategory">Category</span>
+        <span class="project-status" id="modalStatus">Status</span>
+      </div>
+
+      <h3 class="modal-title" id="modalTitle">Project Title</h3>
+      <p class="modal-desc" id="modalDesc"></p>
+
+      <div class="modal-section">
+        <h4>Key Planned Features</h4>
+        <ul class="modal-features" id="modalFeatures"></ul>
+      </div>
+
+      <div class="modal-section">
+        <h4>Technologies &amp; Concepts</h4>
+        <div class="project-tech" id="modalTech"></div>
+      </div>
+
+      <div class="modal-footer">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <span>GitHub Placeholder</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7"></path>
+            <path d="M7 7h10v10"></path>
+          </svg>
+        </a>
+        <button type="button" class="btn btn-glass" id="modalDismiss">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
